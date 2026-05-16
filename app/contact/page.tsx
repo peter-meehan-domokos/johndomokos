@@ -16,8 +16,7 @@ export default function ContactPage() {
         <div className="max-w-2xl">
           <h2 className="mb-6 text-xl font-semibold tracking-tight text-zinc-950">Reach out</h2>
           <p className="mb-6 text-base leading-relaxed text-zinc-700">
-            For inquiries about commissions, training, collaborations, or speaking engagements, please get in touch via
-            email.
+            For inquiries about commissions, training, collaborations, or speaking engagements, please get in touch.
           </p>
 
           <div className="space-y-4">
@@ -29,6 +28,10 @@ export default function ContactPage() {
               >
                 john@johndomokos.com
               </a>
+            </div>
+            <div>
+              <p className="mb-1 text-xs uppercase tracking-[0.16em] text-zinc-500">Phone</p>
+              <p>+44 7920 244 141</p>
             </div>
           </div>
 

@@ -10,10 +10,10 @@ export default function ContactBox() {
           </a>
         </li>
         <li>
-          <p className="mb-1 text-xs uppercase tracking-[0.16em] text-zinc-500">Signal</p>
-          <p>+44 7000 000000</p>
+          <p className="mb-1 text-xs uppercase tracking-[0.16em] text-zinc-500">Phone</p>
+          <p>+44 7920 244 141</p>
         </li>
-        <li>
+        {/*<li>
           <p className="mb-1 text-xs uppercase tracking-[0.16em] text-zinc-500">LinkedIn</p>
           <a
             href="https://www.linkedin.com"
@@ -23,7 +23,7 @@ export default function ContactBox() {
           >
             linkedin.com/in/johndomokos
           </a>
-        </li>
+        </li>*/}
       </ul>
     </aside>
   );
